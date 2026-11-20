@@ -27,5 +27,5 @@ Em desenvolvimento ativo
 
 ---
 
-**Desenvolvido por Vitor** • 14 anos  
+**Desenvolvido por Vitor** • 15 anos  
 Python • Lua • FiveM Developer | Estudando Cybersecurity
